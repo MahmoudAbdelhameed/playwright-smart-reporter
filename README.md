@@ -1,5 +1,11 @@
 # playwright-smart-reporter
 
+> **Fork and provenance notice:** This repository is a fork of
+> [qa-gary-parker/playwright-smart-reporter](https://github.com/qa-gary-parker/playwright-smart-reporter).
+> It is retained for evaluation of the upstream product. This notice prevents the
+> implementation from being presented as original work until repository-specific
+> contributions, tests, and maintenance ownership are documented.
+
 An intelligent Playwright HTML reporter with AI-powered failure analysis, flakiness detection, performance regression alerts, and a modern interactive dashboard. Free and open source (MIT) — every feature included.
 
 ![Report Overview](https://raw.githubusercontent.com/qa-gary-parker/playwright-smart-reporter/master/images/report-overview-dark.png)
